@@ -73,13 +73,13 @@ type Logo = { name: string; src: string; href?: string };
 function LogoSlot({ name, src, href }: Logo) {
   const mark = (
     <Image
-      src={src}
-      alt={name}
-      width={400}
-      height={200}
-      unoptimized
-      className="h-auto max-h-24 w-auto max-w-full object-contain transition-transform duration-500 ease-[var(--ease-out-expo)] hover:scale-105 sm:max-h-28 lg:max-h-32"
-    />
+  src={src}
+  alt={name}
+  width={400}
+  height={200}
+  sizes="(max-width: 639px) 40vw, 14rem"
+  className="h-auto max-h-24 w-auto max-w-full object-contain transition-transform duration-500 ease-[var(--ease-out-expo)] hover:scale-105 sm:max-h-28 lg:max-h-32"
+/>
   );
 
   return (
