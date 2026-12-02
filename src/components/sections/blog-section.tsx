@@ -10,13 +10,13 @@ const posts = [
   {
     title:
       "Atilola, Zara, others shine at Tennista Foundation Junior Tennis' tourney",
-    href: "/media/tennis-news/atilola-zara-others-shine-at-tennista-foundation-junior-tennis-tourney",
+    href: "/media/tennis-news/atilola-zara-shine-at-junior-tennis-open",
     image: "/2025-tournament-1.jpg",
   },
   {
     title:
       "Tennista offer junior tennis tournament winners, runner-ups scholarship",
-    href: "/media/tennis-news/tennista-offer-junior-tennis-tournament-winners-runner-ups-scholarship",
+    href: "/media/tennis-news/tennista-offer-winners-runner-ups-scholarship",
     image: "/2026-tournament-3.jpg",
   },
   {

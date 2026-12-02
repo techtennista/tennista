@@ -9,7 +9,7 @@ import Image from "next/image";
 
 export const newsPosts = [
   {
-    slug: "atilola-zara-others-shine-at-tennista-foundation-junior-tennis-tourney",
+    slug: "atilola-zara-shine-at-junior-tennis-open",
     title:
       "Atilola, Zara, others shine at Tennista Foundation Junior Tennis’ tourney",
     date: "April 21, 2026",
@@ -17,7 +17,7 @@ export const newsPosts = [
     cardImage: "/2025-tournament-1.jpg",
   },
   {
-    slug: "tennista-offer-junior-tennis-tournament-winners-runner-ups-scholarship",
+    slug: "tennista-offer-winners-runner-ups-scholarship",
     title:
       "Tennista offer junior tennis tournament winners, runner-ups scholarship",
     date: "April 21, 2026",
