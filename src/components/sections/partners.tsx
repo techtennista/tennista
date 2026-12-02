@@ -73,17 +73,17 @@ type Logo = { name: string; src: string; href?: string };
 function LogoSlot({ name, src, href }: Logo) {
   const mark = (
     <Image
-      src={src}
-      alt={name}
-      width={400}
-      height={200}
-      sizes="(max-width: 639px) 40vw, 14rem"
-      className="h-auto max-h-20 w-auto max-w-full object-contain transition-transform duration-500 ease-[var(--ease-out-expo)] hover:scale-105 sm:max-h-24 lg:max-h-28"
-    />
+  src={src}
+  alt={name}
+  width={400}
+  height={200}
+  sizes="(max-width: 639px) 40vw, 14rem"
+  className="h-auto max-h-24 w-auto max-w-full object-contain transition-transform duration-500 ease-[var(--ease-out-expo)] hover:scale-105 sm:max-h-28 lg:max-h-32"
+/>
   );
 
   return (
-    <div className="flex min-h-28 w-full items-center justify-center px-2 sm:min-h-32 sm:px-3 lg:min-h-36">
+    <div className="flex min-h-32 w-full items-center justify-center px-3 sm:min-h-36 sm:px-4 lg:min-h-40">
       {href ? (
         <a
           href={href}
@@ -108,7 +108,7 @@ function LogoWall({ logos }: { logos: Logo[] }) {
     <RevealGroup
       as="ul"
       gap={0.07}
-      className="mt-12 grid grid-cols-2 items-center gap-x-4 gap-y-8 sm:mt-14 sm:grid-cols-3 sm:gap-x-8 sm:gap-y-12 lg:gap-x-12 lg:gap-y-16"
+      className="mt-14 grid grid-cols-2 items-center gap-x-6 gap-y-10 sm:mt-14 sm:grid-cols-3 sm:gap-x-10 sm:gap-y-14 lg:gap-x-16 lg:gap-y-16"
     >
       {logos.map((logo, index) => (
         <RevealItem
